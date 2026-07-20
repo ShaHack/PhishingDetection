@@ -95,7 +95,3 @@ Each detected keyword increases the risk score.
 - URL reputation checking
 - Attachment scanning
 - Real-time email filtering
-
-## Author
-
-Your Name
