@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Result</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>{{ result.status }}</h1>
+
+<h2>Risk Score : {{ result.score }}%</h2>
+
+<h3>Reasons</h3>
+
+<ul>
+
+{% for reason in result.reasons %}
+
+<li>{{ reason }}</li>
+
+{% endfor %}
+
+</ul>
+
+<a href="/">Analyze Another Email</a>
+
+</div>
+
+</body>
+
+</html>

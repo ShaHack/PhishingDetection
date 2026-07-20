@@ -1,0 +1,6 @@
+Hello John,
+
+Your meeting starts tomorrow at 10 AM.
+
+Regards,
+ABC Company
