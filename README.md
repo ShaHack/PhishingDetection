@@ -79,7 +79,7 @@ Verdicts: 50+ is SUSPICIOUS, 1-49 INCONCLUSIVE, 0 NO INDICATORS FOUND.
 ## Limitations
 
 Plain text only: no headers, HTML, attachments or reputation lookups. English keywords, short brand list.
-Weights are hand-picked and accuracy has not been measured. It cannot confirm that anything is malicious or safe.
+Weights are hand-picked and recall is low (0.15 on a small synthetic set, see docs/DETECTION_METHODOLOGY.md). It cannot confirm that anything is malicious or safe.
 
 ## Tests
 
@@ -100,3 +100,8 @@ python -m pytest
 - URL reputation checking
 - Attachment scanning
 - Real-time email filtering
+## Project docs
+
+See `docs/` (architecture, installation, usage, testing, security model, methodology, roadmap), `CONTRIBUTING.md` and `SECURITY.md`.
+
+No license has been chosen yet, so reuse is not currently permitted by one.
