@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it.
+title: PhishingDetection
+authors:
+  - name: Gokul S
+repository-code: https://github.com/ShaHack/PhishingDetection
