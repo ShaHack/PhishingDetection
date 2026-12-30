@@ -8,7 +8,7 @@ app.config["MAX_CONTENT_LENGTH"] = 256 * 1024
 
 @app.after_request
 def security_headers(response):
-    response.headers["Content-Security-Policy"] = "default-src 'self'; frame-ancestors 'none'"
+    response.headers["Content-Security-Policy"] = "default-src 'self'; frame-ancestors 'none'; form-action 'self'; base-uri 'none'"
     response.headers["X-Content-Type-Options"] = "nosniff"
     return response
 
