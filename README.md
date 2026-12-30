@@ -7,7 +7,7 @@ This project demonstrates a simple phishing email detection system using Python 
 ## Features
 
 - Upload email (.txt) files
-- Detect common phishing keywords
+- Detect common phishing wording and suspicious links
 - Calculate a phishing risk score
 - Display detection results with reasons
 - Simple web interface using Flask
@@ -42,19 +42,19 @@ PhishingDetectionProject/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/PhishingDetectionProject.git
+git clone https://github.com/ShaHack/PhishingDetection.git
 ```
 
 2. Move into the project folder:
 
 ```bash
-cd PhishingDetectionProject
+cd PhishingDetection
 ```
 
 3. Install Flask:
 
 ```bash
-pip install flask
+pip install -r requirements.txt
 ```
 
 4. Run the application:
@@ -71,17 +71,22 @@ http://127.0.0.1:5000
 
 ## Detection Rules
 
-The application checks for:
+- Wording such as urgent, verify, suspended or password (whole words)
+- Links: http, raw IP, `@` tricks, punycode, deep subdomains, shorteners, lookalikes of a few brands
 
-- urgent
-- verify
-- password
-- click here
-- http:// links
-- login
-- bank
+Verdicts: 50+ is SUSPICIOUS, 1-49 INCONCLUSIVE, 0 NO INDICATORS FOUND.
 
-Each detected keyword increases the risk score.
+## Limitations
+
+Plain text only: no headers, HTML, attachments or reputation lookups. English keywords, short brand list.
+Weights are hand-picked and accuracy has not been measured. It cannot confirm that anything is malicious or safe.
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest
+```
 
 ## Sample Files
 
