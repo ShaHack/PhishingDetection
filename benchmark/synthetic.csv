@@ -1,0 +1,41 @@
+label,text
+phishing,Urgent: verify your password now http://paypal-verify.example/login
+phishing,Your account is suspended. Click here immediately http://10.2.3.4/a
+phishing,Microsoft security: sign in at https://micros0ft.example/reset
+phishing,Verify your bank login https://bank.example@198.51.100.7/
+phishing,"Parcel held, pay the fee at http://bit.ly/x1y2z3"
+phishing,Your Netflix payment failed https://netf1ix.example/pay
+phishing,Invoice attached. Open https://xn--pypal-4ve.example/inv
+phishing,"Mailbox full, upgrade at http://mail.a.b.c.example/q"
+phishing,CEO here. Buy gift cards today and send me the codes.
+phishing,"I changed banks, please pay this month to the new account."
+phishing,Your apple ID was locked. Restore it: https://appleid-help.example/
+phishing,Refund waiting: https://amazon-refunds.example/claim
+phishing,Reply with your one-time code to keep your account.
+phishing,You won a prize. Claim at https://prize.example/win
+phishing,"Password expires today, keep it at https://portal.example/keep"
+phishing,"Final warning: urgent action needed, verify at http://secure.example/v"
+phishing,Shared document for you https://docs-share.example/view
+phishing,HR: review your new salary http://hr.example/s
+phishing,Your g00gle storage is full https://g00gle.example/
+phishing,"Call this number immediately, your computer is infected."
+legitimate,"Hello John, your meeting starts tomorrow at 10 AM."
+legitimate,Lunch on Friday?
+legitimate,The build passed: https://ci.example/run/42
+legitimate,Minutes are at https://wiki.example/minutes
+legitimate,Please verify the figures in section 2 before Monday.
+legitimate,We never ask for your password by email.
+legitimate,Urgent: the meeting room changed to B12.
+legitimate,Your order shipped. Track it: https://shop.example/track
+legitimate,Reset your password at https://accounts.example/reset if you asked to.
+legitimate,The bank holiday is on Monday.
+legitimate,Old intranet page: http://intranet.example/home
+legitimate,Router admin is at http://192.168.1.1/ on the office network.
+legitimate,Short link to the slides: https://bit.ly/slides-demo
+legitimate,"Login issues are fixed, thanks for reporting."
+legitimate,Our bank branch closes early today.
+legitimate,Happy birthday!
+legitimate,"The server was suspended for maintenance, back at 6."
+legitimate,Reply immediately if you can join the call.
+legitimate,See https://docs.python.org/3/ for details.
+legitimate,Can you send the report when you get a chance?
